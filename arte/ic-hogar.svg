@@ -1,0 +1,7 @@
+<svg id="ic-hogar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="ihogar" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M6 29L32 7L58 29M13 24V55H51V24M25 54V38H39V54M32 22V28" fill="none" stroke="url(#ihogar)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

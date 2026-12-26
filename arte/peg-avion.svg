@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<linearGradient id="pegavion-m" x1=".24" y1=".03" x2=".54" y2="1"><stop offset="0%" stop-color="#96ffe8"/><stop offset="6%" stop-color="#fffdf3"/><stop offset="14%" stop-color="#b8d5fc"/><stop offset="29%" stop-color="#3e408e"/><stop offset="40%" stop-color="#100d33"/><stop offset="46%" stop-color="#100d33"/><stop offset="50%" stop-color="#96ffe8"/><stop offset="53%" stop-color="#fffbff"/><stop offset="56%" stop-color="#fffdf3"/><stop offset="64%" stop-color="#b8d5fc"/><stop offset="82%" stop-color="#3e408e"/><stop offset="91%" stop-color="#b8d5fc"/><stop offset="97%" stop-color="#96ffe8"/><stop offset="100%" stop-color="#fffdf3"/></linearGradient>
+<linearGradient id="pegavion-s" x1="0" y1="0" x2="1" y2=".15"><stop offset="0%" stop-color="#fffdf3"/><stop offset="15%" stop-color="#b8d5fc"/><stop offset="34%" stop-color="#3e408e"/><stop offset="50%" stop-color="#100d33"/><stop offset="61%" stop-color="#96ffe8"/><stop offset="73%" stop-color="#fffdf6"/><stop offset="81%" stop-color="#b8d5fc"/><stop offset="97%" stop-color="#3e408e"/><stop offset="100%" stop-color="#fffdf3"/></linearGradient>
+
+</defs>
+<g id="pieza"><g transform="rotate(42 60 60)"><path d="M52 39Q50 6 60 4Q71 5 68 39L112 66V76L68 62L66 91L82 103L81 110L60 105L38 110V104L54 91L52 62L8 76V66Z" fill="url(#pegavion-s)" stroke="#fffdf3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 67L53 41V59ZM111 68L68 41V59Z" fill="url(#pegavion-m)"/><path d="M55 20Q60 16 65 20" fill="none" stroke="#100d33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>

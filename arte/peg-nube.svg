@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<linearGradient id="pegnube-m" x1=".24" y1=".03" x2=".54" y2="1"><stop offset="0%" stop-color="#9583ff"/><stop offset="6%" stop-color="#c1fff4"/><stop offset="14%" stop-color="#41c7ff"/><stop offset="29%" stop-color="#3041c2"/><stop offset="40%" stop-color="#11143d"/><stop offset="46%" stop-color="#11143d"/><stop offset="50%" stop-color="#9583ff"/><stop offset="53%" stop-color="#fffbff"/><stop offset="56%" stop-color="#c1fff4"/><stop offset="64%" stop-color="#41c7ff"/><stop offset="82%" stop-color="#3041c2"/><stop offset="91%" stop-color="#41c7ff"/><stop offset="97%" stop-color="#9583ff"/><stop offset="100%" stop-color="#c1fff4"/></linearGradient>
+<radialGradient id="pegnube-v" cx=".36" cy=".23" r=".82"><stop offset="0%" stop-color="#fff9e2"/><stop offset="16%" stop-color="#c1fff4"/><stop offset="37%" stop-color="#41c7ff"/><stop offset="68%" stop-color="#3041c2"/><stop offset="82%" stop-color="#11143d"/><stop offset="94%" stop-color="#9583ff"/><stop offset="100%" stop-color="#41c7ff"/></radialGradient>
+
+</defs>
+<g id="pieza"><path d="M26 92C-2 89-2 48 27 48C29 11 84 9 87 46C120 40 127 92 91 92Z" fill="url(#pegnube-m)" stroke="#c1fff4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 50C38 14 78 20 82 46Q64 68 31 50" fill="url(#pegnube-v)"/><path d="M10 64Q14 52 28 52M86 50Q101 48 106 61" fill="none" stroke="#eafffc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(81 81) scale(0.9)"><path d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z" fill="#c1fff4"/></g></g>
+</svg>

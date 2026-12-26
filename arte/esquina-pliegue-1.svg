@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="esquina-pliegue-1" viewBox="0 0 64 64"><defs><linearGradient id="esquina-pliegue-1-p" x1=".24" y1=".03" x2=".54" y2="1"><stop offset="0%" stop-color="#65d8ff"/><stop offset="6%" stop-color="#ffd1ed"/><stop offset="14%" stop-color="#ff6abe"/><stop offset="29%" stop-color="#ad1a7d"/><stop offset="40%" stop-color="#340c49"/><stop offset="46%" stop-color="#340c49"/><stop offset="50%" stop-color="#65d8ff"/><stop offset="53%" stop-color="#fffbff"/><stop offset="56%" stop-color="#ffd1ed"/><stop offset="64%" stop-color="#ff6abe"/><stop offset="82%" stop-color="#ad1a7d"/><stop offset="91%" stop-color="#ff6abe"/><stop offset="97%" stop-color="#65d8ff"/><stop offset="100%" stop-color="#ffd1ed"/></linearGradient></defs>
+<g id="reverso"><path d="M50 64Q60.92 60.08 64 50V64Z" fill="#18102d" stroke="none" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/></g>
+<g id="papel"><path d="M0 0H64V50L50 64H0Z" fill="#fff1d2" stroke="none" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/></g>
+<g id="pliegue"><path d="M50 64Q53 57 51 51Q60 54 64 50Z" fill="url(#esquina-pliegue-1-p)" stroke="#fff5da" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/></g>
+<g id="brillo"><g transform="translate(54 54) scale(0.16666666666666666)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" fill="white" stroke="none" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/></g></g>
+
+</svg>

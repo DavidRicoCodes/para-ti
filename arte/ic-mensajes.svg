@@ -1,0 +1,7 @@
+<svg id="ic-mensajes" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="imensajes" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M28 42H23L9 52L11 39Q5 34 5 24Q5 9 23 9H30Q47 9 47 23Q47 42 28 42ZM48 24Q60 28 59 40Q59 46 54 49L56 57L44 51H39Q28 51 24 43M17 25H18M25 25H26M33 25H34" fill="none" stroke="url(#imensajes)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg id="ic-medalla" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="imedalla" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M10 7H25L37 25M54 7H39L32 17M10 7L23 28M54 7L41 28M15 41A17 17 0 1 0 49 41A17 17 0 1 0 15 41ZM26 40L30 45L39 36" fill="none" stroke="url(#imedalla)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

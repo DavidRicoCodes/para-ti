@@ -1,0 +1,7 @@
+<svg id="ic-candado-abierto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="icandado-abierto" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M17 27H47Q52 27 52 33V51Q52 56 46 56H18Q12 56 12 50V33Q12 27 17 27ZM20 26V18C20 2 44 2 44 18M32 39V46M30 39A2 2 0 1 0 34 39A2 2 0 1 0 30 39" fill="none" stroke="url(#icandado-abierto)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

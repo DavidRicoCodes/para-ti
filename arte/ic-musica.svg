@@ -1,0 +1,7 @@
+<svg id="ic-musica" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="imusica" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M24 48V14L54 7V42M24 23L54 16M24 48A9 7 0 1 1 6 48A9 7 0 1 1 24 48M54 42A9 7 0 1 1 36 42A9 7 0 1 1 54 42" fill="none" stroke="url(#imusica)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

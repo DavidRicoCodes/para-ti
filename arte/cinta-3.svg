@@ -1,0 +1,8 @@
+<svg id="cinta-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640">
+<defs>
+<linearGradient id="cinta3-m" x1=".24" y1=".03" x2=".54" y2="1"><stop offset="0%" stop-color="#66fffd"/><stop offset="6%" stop-color="#ffd6fd"/><stop offset="14%" stop-color="#a697ff"/><stop offset="29%" stop-color="#5031c9"/><stop offset="40%" stop-color="#19113d"/><stop offset="46%" stop-color="#19113d"/><stop offset="50%" stop-color="#66fffd"/><stop offset="53%" stop-color="#fffbff"/><stop offset="56%" stop-color="#ffd6fd"/><stop offset="64%" stop-color="#a697ff"/><stop offset="82%" stop-color="#5031c9"/><stop offset="91%" stop-color="#a697ff"/><stop offset="97%" stop-color="#66fffd"/><stop offset="100%" stop-color="#ffd6fd"/></linearGradient>
+<linearGradient id="cinta3-n" x1=".1" y1="0" x2=".45" y2="1"><stop offset="0%" stop-color="#66fffd"/><stop offset="10%" stop-color="#19113d"/><stop offset="50%" stop-color="#080919"/><stop offset="79%" stop-color="#5031c9"/><stop offset="100%" stop-color="#a697ff"/></linearGradient>
+
+</defs>
+<g id="cinta"><path d="M150 -35C299 48 102 171 85 245S114 403 185 368S107 273 68 390S317 583 208 681" fill="none" stroke="url(#cinta3-n)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(-4 0)"><path d="M150 -35C299 48 102 171 85 245S114 403 185 368S107 273 68 390S317 583 208 681" fill="none" stroke="url(#cinta3-m)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(-10 0)"><path d="M150 -35C299 48 102 171 85 245S114 403 185 368S107 273 68 390S317 583 208 681" fill="none" stroke="#ffd6fd" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>

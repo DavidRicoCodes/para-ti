@@ -1,0 +1,7 @@
+<svg id="ic-llamada" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="illamada" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M9 12L17 6Q21 4 24 10L29 21L22 29Q27 38 36 42L44 35L56 41Q61 44 57 50L51 57C39 62 3 29 9 12ZM39 7Q56 10 57 26M38 16Q47 17 48 26" fill="none" stroke="url(#illamada)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

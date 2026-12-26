@@ -1,0 +1,7 @@
+<svg id="ic-reloj" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="ireloj" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M32 6A26 26 0 1 1 31.99 6ZM32 16V33L45 40M12 32H14M49 32H51M32 50V52" fill="none" stroke="url(#ireloj)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

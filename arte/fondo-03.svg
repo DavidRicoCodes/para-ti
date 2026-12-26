@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640">
+<defs>
+<radialGradient id="f3-halo" cx=".5" cy=".5" r=".5"><stop offset="0%" stop-color="#4e32ff" stop-opacity="0"/><stop offset="32%" stop-color="#452cf0" stop-opacity=".05"/><stop offset="53%" stop-color="#6635ff" stop-opacity=".32"/><stop offset="64%" stop-color="#8068ff"/><stop offset="69%" stop-color="#b6b7ff"/><stop offset="72%" stop-color="#98f6fb"/><stop offset="76%" stop-color="#7499ff"/><stop offset="80%" stop-color="#6745f4" stop-opacity=".8"/><stop offset="88%" stop-color="#5424d6" stop-opacity=".2"/><stop offset="100%" stop-color="#302089" stop-opacity="0"/></radialGradient>
+<radialGradient id="f3-eco" cx=".5" cy=".5" r=".5"><stop offset="0%" stop-color="#080720" stop-opacity="0"/><stop offset="46%" stop-color="#140b28" stop-opacity="0"/><stop offset="61%" stop-color="#4925f8" stop-opacity=".6"/><stop offset="69%" stop-color="#9c83ff"/><stop offset="76%" stop-color="#94a1ff"/><stop offset="82%" stop-color="#4324bc" stop-opacity=".6"/><stop offset="98%" stop-color="#150c20" stop-opacity="0"/></radialGradient>
+<radialGradient id="f3-aire" cx=".5" cy=".5" r=".5"><stop offset="0%" stop-color="#765bff" stop-opacity=".7"/><stop offset="55%" stop-color="#4420f5" stop-opacity=".35"/><stop offset="100%" stop-color="#0c0826" stop-opacity="0"/></radialGradient>
+<linearGradient id="f3-filo" x1="0" y1=".2" x2="1" y2=".8"><stop offset="0%" stop-color="#3528dc" stop-opacity="0"/><stop offset="28%" stop-color="#7d70ff"/><stop offset="52%" stop-color="#e2cfff"/><stop offset="70%" stop-color="#9b8cff"/><stop offset="100%" stop-color="#5b42ad" stop-opacity="0"/></linearGradient>
+<filter id="f3-suave" x="-60%" y="-90%" width="220%" height="280%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="f3-vapor" x="-50%" y="-80%" width="200%" height="260%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="f3-grano" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".77" numOctaves="3" stitchTiles="stitch" seed="31"/>
+<feColorMatrix type="saturate" values="0"/>
+<feComponentTransfer><feFuncA type="linear" slope="0" intercept=".145"/></feComponentTransfer>
+</filter>
+</defs>
+<g id="lejos">
+<rect x="-36" y="-64" width="432" height="768" fill="#080810"/>
+<ellipse cx="46" cy="12" rx="341" ry="250" fill="url(#f3-aire)"/>
+<ellipse cx="301" cy="659" rx="317" ry="218" fill="url(#f3-aire)"/>
+</g>
+<g id="medio">
+<g transform="rotate(-21 94 0)" filter="url(#f3-suave)">
+<ellipse cx="94" cy="-38" rx="318" ry="169" fill="url(#f3-halo)"/>
+<ellipse cx="110" cy="-39" rx="194" ry="98" fill="url(#f3-eco)"/>
+</g>
+<g transform="rotate(-24 300 650)" filter="url(#f3-suave)">
+<ellipse cx="322" cy="679" rx="345" ry="172" fill="url(#f3-halo)"/>
+<ellipse cx="325" cy="666" rx="203" ry="89" fill="url(#f3-eco)"/>
+</g>
+</g>
+<g id="cerca">
+<path d="M-65 153C35 202 203 112 282 4C165 110 29 162-65 107Z" fill="url(#f3-filo)" filter="url(#f3-vapor)"/>
+<path d="M32 660C93 568 292 449 432 494C309 495 144 578 32 660Z" fill="url(#f3-filo)" filter="url(#f3-suave)"/>
+<path d="M161 675C213 575 352 519 427 540" fill="none" stroke="#8871ff" stroke-width="16" filter="url(#f3-vapor)"/>
+<rect x="-22" y="-36" width="404" height="712" filter="url(#f3-grano)"/>
+</g>
+</svg>
+

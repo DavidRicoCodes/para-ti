@@ -1,0 +1,7 @@
+<svg id="ic-anillo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="ianillo" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M26 23A18 18 0 1 0 38 23M18 14L25 6H39L46 14L32 28ZM19 14H45M21 39L24 34" fill="none" stroke="url(#ianillo)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

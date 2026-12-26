@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="sapito-ladron-salto" viewBox="0 0 120 120"><defs>
+
+<linearGradient id="sapito-ladron-salto-s2-skin" x1=".24" y1="0" x2=".38" y2="1"><stop offset="0%" stop-color="#fbffd0"/><stop offset="7%" stop-color="#bbff6c"/><stop offset="15%" stop-color="#43ffb7"/><stop offset="31%" stop-color="#0eddbc"/><stop offset="46%" stop-color="#039f97"/><stop offset="57%" stop-color="#074e62"/><stop offset="63%" stop-color="#072737"/><stop offset="72%" stop-color="#075c72"/><stop offset="81%" stop-color="#269dba"/><stop offset="90%" stop-color="#34ffdf"/><stop offset="98%" stop-color="#7084fc"/><stop offset="100%" stop-color="#172149"/></linearGradient>
+<radialGradient id="sapito-ladron-salto-s2-limb" cx=".38" cy=".16" r=".82"><stop offset="0%" stop-color="#efffb2"/><stop offset="10%" stop-color="#acff5c"/><stop offset="21%" stop-color="#3eeaa7"/><stop offset="49%" stop-color="#00a896"/><stop offset="64%" stop-color="#075a60"/><stop offset="78%" stop-color="#032e42"/><stop offset="88%" stop-color="#066581"/><stop offset="95%" stop-color="#58eaea"/><stop offset="100%" stop-color="#7a71f5"/></radialGradient>
+<linearGradient id="sapito-ladron-salto-s2-belly" x1=".5" y1=".02" x2=".31" y2=".96"><stop offset="0%" stop-color="#043742"/><stop offset="15%" stop-color="#2fa6a7"/><stop offset="27%" stop-color="#c5ff9b"/><stop offset="50%" stop-color="#f3ffa1"/><stop offset="71%" stop-color="#bff97e"/><stop offset="90%" stop-color="#21b594"/><stop offset="100%" stop-color="#046286"/></linearGradient>
+<linearGradient id="sapito-ladron-salto-s2-iris" x1=".35" y1="0" x2=".69" y2="1"><stop offset="0%" stop-color="#ff713e"/><stop offset="19%" stop-color="#ffb746"/><stop offset="44%" stop-color="#fbff70"/><stop offset="66%" stop-color="#ccfc65"/><stop offset="86%" stop-color="#50ff94"/><stop offset="100%" stop-color="#00bbc5"/></linearGradient>
+<linearGradient id="sapito-ladron-salto-s2-feet" x1=".46" y1="0" x2=".48" y2="1"><stop offset="0%" stop-color="#c5ff7e"/><stop offset="22%" stop-color="#5cf6ba"/><stop offset="57%" stop-color="#07bca1"/><stop offset="81%" stop-color="#007381"/><stop offset="100%" stop-color="#586bda"/></linearGradient>
+<linearGradient id="sapito-ladron-salto-s2-mirror" x1="0" y1="0" x2="1" y2=".5"><stop offset="0%" stop-color="#dfff95" stop-opacity="0"/><stop offset="40%" stop-color="#ecffce"/><stop offset="74%" stop-color="#a2ffe1"/><stop offset="100%" stop-color="#21dd9a" stop-opacity="0"/></linearGradient>
+
+
+</defs>
+<g id="pose"><g transform="translate(4 13) rotate(-10 60 60) scale(.81 .81)"><g transform="translate(14 -8)"><g id="saco"><path d="M83 47L76 32L89 36L100 29L96 47C126 65 126 100 96 101Q74 99 71 87Z" fill="#fe9963" stroke="#fffaff" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/><path d="M82 47L97 45" fill="none" stroke="#500f3d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/><path d="M103 60Q114 72 109 82" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/></g>
+</g>
+<g id="patas">
+<path d="M37 50Q11 51 18 74Q22 82 32 86L19 99Q8 95 6 101Q6 106 16 104Q6 112 15 113L24 106Q22 117 29 114L47 91Q55 85 43 73Z" fill="url(#sapito-ladron-salto-s2-limb)"/>
+<path d="M83 47Q108 47 102 70Q100 76 88 83L101 97Q113 91 114 99L105 102Q118 107 109 111L99 105Q103 116 96 113L75 91Q66 85 78 71Z" fill="url(#sapito-ladron-salto-s2-limb)"/>
+<path d="M34 59Q14 55 6 31Q-3 21 5 21L9 24Q4 10 11 12L15 23Q24 12 23 21L18 29Q23 43 40 44ZM83 57Q108 52 114 28Q121 19 114 19L110 22Q116 9 109 10L104 21Q96 12 96 20L101 28Q96 39 82 41Z" fill="url(#sapito-ladron-salto-s2-feet)"/>
+<path d="M24 73Q20 62 30 60M98 68Q97 58 92 56M17 40L11 29M104 39L109 28M24 98L35 86M88 87L98 98" fill="none" stroke="#93ffdc" stroke-linecap="round" stroke-width="2.1"/>
+</g><g id="cuerpo"><g transform="translate(7 -5) scale(.88 .9)"><path d="M34 46Q14 71 33 87C48 101 89 99 94 78Q98 62 79 42Z" fill="url(#sapito-ladron-salto-s2-skin)"/>
+<path d="M33 53Q25 84 54 92C72 97 90 83 83 61L72 45Z" fill="url(#sapito-ladron-salto-s2-belly)"/>
+<path d="M16 45C18 39 15 26 24 20C34 13 45 21 47 28Q54 27 62 28C71 9 95 14 95 34C95 41 102 44 97 54C90 68 35 73 19 58Q12 53 16 45Z" fill="url(#sapito-ladron-salto-s2-skin)"/>
+<path d="M19 48C29 55 65 54 91 45C80 50 76 57 53 58Q33 59 19 48Z" fill="#087d74"/>
+<path d="M18 53C30 65 66 64 92 52C80 66 38 75 18 53Z" fill="url(#sapito-ladron-salto-s2-mirror)"/>
+<path d="M41 38Q48 28 66 32Q51 31 41 38" fill="#cbffca"/>
+<path d="M84 23Q96 29 92 43Q97 31 84 23M21 32Q23 19 36 21Q24 16 21 32" fill="#f3ffcc"/>
+
+<path d="M83 47l3-1.6m2.5 4 2-1.2M27 48l-2-1" stroke="#52ffb2" stroke-width="1.8" stroke-linecap="round"/></g></g><g transform="translate(7 -5) scale(.88 .9)"><g id="antifaz"><path d="M15 29Q30 16 48 27Q68 15 86 28L82 43Q71 50 49 40Q30 50 16 42Z" fill="#160b31" stroke="#fffaff" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/><path d="M82 34L100 23L95 34L104 41Z" fill="#36145e" stroke="#fffaff" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd"/></g>
+</g><g id="ojos"><g transform="translate(7 -5) scale(.88 .9)">
+<path d="M19 39C20 24 35 20 41 35C39 44 25 48 19 39ZM64 35C67 20 86 19 90 34C86 44 68 46 64 35Z" fill="#061a2b"/>
+<path d="M21 38Q29 23 40 35Q32 47 21 38M66 35Q77 20 88 34Q77 46 66 35" fill="url(#sapito-ladron-salto-s2-iris)"/>
+<path d="M22 37Q29 32 37 36Q29 41 22 37M67 34Q75 29 85 34Q75 39 67 34" fill="#09122a"/>
+<path d="M19 36Q28 17 42 32Q28 22 19 36M64 32Q74 12 90 30Q77 18 64 32" fill="url(#sapito-ladron-salto-s2-mirror)"/>
+</g></g><g id="boca" fill="#062536"><g transform="translate(7 -5) scale(.88 .9)">
+<path d="M27 50Q41 55 63 50C71 48 75 44 79 47Q55 61 27 50Z"/>
+<path d="M40 43q2-4 3 0ZM54 42q2-4 3 0Z"/>
+</g></g>
+</g></g>
+
+</svg>

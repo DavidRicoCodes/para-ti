@@ -1,0 +1,7 @@
+<svg id="ic-sol" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="isol" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M17 32A15 15 0 1 1 47 32A15 15 0 1 1 17 32ZM32 5V10M32 54V59M5 32H10M54 32H59M13 13L16 16M48 48L51 51M13 51L16 48M48 16L51 13" fill="none" stroke="url(#isol)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

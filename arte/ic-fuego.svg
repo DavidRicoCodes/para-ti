@@ -1,0 +1,7 @@
+<svg id="ic-fuego" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="ifuego" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M30 5Q52 17 51 39C51 65 11 64 11 38Q11 27 21 20L23 31Q35 21 30 5ZM25 54Q19 47 33 33Q45 50 36 56" fill="none" stroke="url(#ifuego)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

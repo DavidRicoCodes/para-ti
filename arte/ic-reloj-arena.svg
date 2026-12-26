@@ -1,0 +1,7 @@
+<svg id="ic-reloj-arena" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="ireloj-arena" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M12 7H52M12 57H52M18 8C18 27 29 27 29 32S18 37 18 56M46 8C46 27 35 27 35 32S46 37 46 56M25 51L32 46L39 51M26 19H38" fill="none" stroke="url(#ireloj-arena)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg id="ic-dias" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="idias" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M16 13H48Q56 13 56 21V49Q56 56 49 56H15Q8 56 8 49V21Q8 13 16 13ZM20 7V19M44 7V19M9 26H55M20 36H22M31 36H33M42 36H44M20 46H22M31 46H33" fill="none" stroke="url(#idias)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

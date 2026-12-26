@@ -1,0 +1,7 @@
+<svg id="ic-corazon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="icorazon" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M32 55C25 50 6 36 6 23C6 8 24 4 32 19C40 4 58 8 58 23C58 35 40 51 32 55ZM13 23Q14 17 20 17" fill="none" stroke="url(#icorazon)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

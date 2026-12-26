@@ -1,0 +1,7 @@
+<svg id="ic-gato" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="igato" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M10 26L9 8L24 18Q32 15 40 18L55 8L54 26Q60 53 32 55Q4 53 10 26ZM20 30V33M44 30V33M29 38L32 40L35 38M16 39L5 37M17 45L6 48M48 39L59 37M47 45L58 48" fill="none" stroke="url(#igato)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

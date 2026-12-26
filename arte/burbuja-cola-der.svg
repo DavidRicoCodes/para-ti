@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<radialGradient id="burbujacolader-v" cx=".36" cy=".23" r=".82"><stop offset="0%" stop-color="#fff9e2"/><stop offset="16%" stop-color="#ffeab0"/><stop offset="37%" stop-color="#ff845e"/><stop offset="68%" stop-color="#d32658"/><stop offset="82%" stop-color="#370921"/><stop offset="94%" stop-color="#bd69ff"/><stop offset="100%" stop-color="#ff845e"/></radialGradient>
+
+</defs>
+<g id="pieza"><g transform="translate(120 0) scale(-1 1)"><path d="M50 20H104V80Q91 75 78 85Q51 106 9 101Q49 82 50 20Z" fill="url(#burbujacolader-v)"/><path d="M23 98Q53 85 61 47Q60 82 23 98" fill="#ffeab0"/></g></g>
+</svg>

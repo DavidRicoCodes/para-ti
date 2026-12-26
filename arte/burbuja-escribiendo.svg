@@ -1,0 +1,7 @@
+<svg id="burbuja-escribiendo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<radialGradient id="burbujaescribiendo-v" cx=".36" cy=".23" r=".82"><stop offset="0%" stop-color="#fff9e2"/><stop offset="16%" stop-color="#c1ff93"/><stop offset="37%" stop-color="#19ffbf"/><stop offset="68%" stop-color="#007e85"/><stop offset="82%" stop-color="#03243a"/><stop offset="94%" stop-color="#6676ff"/><stop offset="100%" stop-color="#19ffbf"/></radialGradient>
+
+</defs>
+<g id="puntos"><g id="punto-1"><ellipse cx="23" cy="60" rx="14" ry="14" fill="url(#burbujaescribiendo-v)"/></g><g id="punto-2"><ellipse cx="60" cy="60" rx="14" ry="14" fill="url(#burbujaescribiendo-v)"/></g><g id="punto-3"><ellipse cx="97" cy="60" rx="14" ry="14" fill="url(#burbujaescribiendo-v)"/></g></g>
+</svg>

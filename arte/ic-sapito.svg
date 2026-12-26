@@ -1,0 +1,7 @@
+<svg id="ic-sapito" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="isapito" x1=".12" y1="0" x2=".76" y2="1"><stop offset="0%" stop-color="#84ffe0"/><stop offset="28%" stop-color="#68e3ff"/><stop offset="55%" stop-color="#bea6ff"/><stop offset="81%" stop-color="#ff91a9"/><stop offset="100%" stop-color="#fff198"/></linearGradient>
+
+</defs>
+<path d="M9 27C5 12 23 6 28 19Q32 18 36 19C42 5 59 15 55 27C66 43 48 53 32 53C15 53-2 42 9 27ZM15 24Q19 22 22 24M42 24Q45 22 49 24M20 37Q32 45 45 36" fill="none" stroke="url(#isapito)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

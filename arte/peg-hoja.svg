@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<linearGradient id="peghoja-m" x1=".24" y1=".03" x2=".54" y2="1"><stop offset="0%" stop-color="#28eac2"/><stop offset="6%" stop-color="#fffdb3"/><stop offset="14%" stop-color="#ccff32"/><stop offset="29%" stop-color="#327658"/><stop offset="40%" stop-color="#172434"/><stop offset="46%" stop-color="#172434"/><stop offset="50%" stop-color="#28eac2"/><stop offset="53%" stop-color="#fffbff"/><stop offset="56%" stop-color="#fffdb3"/><stop offset="64%" stop-color="#ccff32"/><stop offset="82%" stop-color="#327658"/><stop offset="91%" stop-color="#ccff32"/><stop offset="97%" stop-color="#28eac2"/><stop offset="100%" stop-color="#fffdb3"/></linearGradient>
+<linearGradient id="peghoja-s" x1="0" y1="0" x2="1" y2=".15"><stop offset="0%" stop-color="#fffdb3"/><stop offset="15%" stop-color="#ccff32"/><stop offset="34%" stop-color="#327658"/><stop offset="50%" stop-color="#172434"/><stop offset="61%" stop-color="#28eac2"/><stop offset="73%" stop-color="#fffdf6"/><stop offset="81%" stop-color="#ccff32"/><stop offset="97%" stop-color="#327658"/><stop offset="100%" stop-color="#fffdb3"/></linearGradient>
+<radialGradient id="peghoja-v" cx=".36" cy=".23" r=".82"><stop offset="0%" stop-color="#fff9e2"/><stop offset="16%" stop-color="#fffdb3"/><stop offset="37%" stop-color="#ccff32"/><stop offset="68%" stop-color="#327658"/><stop offset="82%" stop-color="#172434"/><stop offset="94%" stop-color="#28eac2"/><stop offset="100%" stop-color="#ccff32"/></radialGradient>
+
+</defs>
+<g id="pieza"><path d="M20 92C0 16 70 33 108 7Q117 114 31 96Z" fill="url(#peghoja-m)" stroke="#fffdb3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 89Q17 41 65 31L102 14Z" fill="url(#peghoja-v)"/><path d="M11 111Q46 66 96 24M48 69L48 50M67 52L91 53" fill="none" stroke="url(#peghoja-s)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

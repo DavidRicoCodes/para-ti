@@ -1,0 +1,7 @@
+<svg id="confeti-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="confeti3-m" x1=".24" y1=".03" x2=".54" y2="1"><stop offset="0%" stop-color="#66fffd"/><stop offset="6%" stop-color="#ffd6fd"/><stop offset="14%" stop-color="#a697ff"/><stop offset="29%" stop-color="#5031c9"/><stop offset="40%" stop-color="#19113d"/><stop offset="46%" stop-color="#19113d"/><stop offset="50%" stop-color="#66fffd"/><stop offset="53%" stop-color="#fffbff"/><stop offset="56%" stop-color="#ffd6fd"/><stop offset="64%" stop-color="#a697ff"/><stop offset="82%" stop-color="#5031c9"/><stop offset="91%" stop-color="#a697ff"/><stop offset="97%" stop-color="#66fffd"/><stop offset="100%" stop-color="#ffd6fd"/></linearGradient>
+
+</defs>
+<g id="papel"><path fill-rule="evenodd" d="M12 5Q63 16 53 60L30 53Q38 25 8 22Z" fill="url(#confeti3-m)" stroke="#ffd6fd" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
